@@ -13,6 +13,6 @@
   "author": "Chad Voegele",
   "license": "MIT",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6"
+    "@11ty/eleventy": "^3.2.0"
   }
 }
